@@ -2664,7 +2664,7 @@ wheels = [
 
 [[package]]
 name = "docling-core"
-version = "2.108.0"
+version = "2.109.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "defusedxml" },
@@ -2684,9 +2684,9 @@ dependencies = [
     { name = "typer" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d1/bf/c33b425d1d38816225090c1f9564d8b9cf2bc8db95c66488a755c64bb663/docling_core-2.108.0.tar.gz", hash = "sha256:14176b28ec993584207b3b84dcc0cbd1c6f258cf66e2621f4fcee00d3301ab2b", size = 525056, upload-time = "2026-11-20T14:35:28.14Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/58/21/45e1d6c84a45d373c53502aa6b743158bd279988d9ee0291f1e731350470/docling_core-2.109.0.tar.gz", hash = "sha256:65341f0ca97a013b23019d06f19913e266ab6b6b005f7d9c0a9d8d472b20652c", size = 554069, upload-time = "2026-12-01T13:11:54.149Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b4/ff/2b5e353fb307916e0927692a5fe40285ce035f396e25f1cc3721cb1dbf5c/docling_core-2.108.0-py3-none-any.whl", hash = "sha256:ffda59d5f497aa2cf4d9b17fc706ea89a9e160ca0fdc502560bb31980d9c9036", size = 358558, upload-time = "2026-11-20T14:35:26.48Z" },
+    { url = "https://files.pythonhosted.org/packages/02/be/5c4c24586e14aaf5aa787541d83f6e056764ef4dcce120f3ff1995d6b722/docling_core-2.109.0-py3-none-any.whl", hash = "sha256:b1dcf44a288561f1d66d8d79fcbbd88c5e35ba51acaff1844cc5be185e4b1782", size = 367986, upload-time = "2026-12-01T13:11:52.284Z" },
 ]
 
 [package.optional-dependencies]
@@ -3002,7 +3002,7 @@ requires-dist = [
     { name = "docling-core", specifier = ">=2.103.0" },
     { name = "docling-jobkit", extras = ["rq", "ray", "vlm", "azure", "gcloudstorage", "gdrive"], specifier = ">=3.10.0,<4" },
     { name = "docling-mcp", specifier = ">=1.0.0" },
-    { name = "docling-slim", extras = ["standard", "service-client", "models-remote", "format-opendocument"], specifier = ">=2.152.0,<3.0.0" },
+    { name = "docling-slim", extras = ["standard", "service-client", "models-remote", "format-opendocument"], url = "https://github.com/muslimpribadi/docling/archive/e7e8db27f7f9e775e621d2ed47d93b0b32d49c0d.tar.gz" },
     { name = "easyocr", marker = "extra == 'easyocr'", specifier = ">=1.7" },
     { name = "fastapi", extras = ["standard"], specifier = ">=0.138.0,<1.0.0" },
     { name = "flash-attn", marker = "sys_platform == 'linux' and extra == 'flash-attn'", specifier = "~=2.8.2" },
@@ -3111,8 +3111,8 @@ typecheck = [
 
 [[package]]
 name = "docling-slim"
-version = "2.155.0"
-source = { registry = "https://pypi.org/simple" }
+version = "2.156.0"
+source = { url = "https://github.com/muslimpribadi/docling/archive/e7e8db27f7f9e775e621d2ed47d93b0b32d49c0d.tar.gz" }
 dependencies = [
     { name = "certifi" },
     { name = "docling-core" },
@@ -3125,10 +3125,7 @@ dependencies = [
     { name = "requests" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a5/dc/d5fa262ef94ba167cace610d1f21093e8117ae9ce11f05e2602d19d165db/docling_slim-2.155.0.tar.gz", hash = "sha256:ebcb7753600e7ac8746c48ba4f4590dd46ed51281570fac8a278f945928eaa66", size = 1113576, upload-time = "2026-11-30T11:59:43.393Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/0c/53/ab057e9365a604c59c4323b9f6a66910385df913b36923248de35ba6be18/docling_slim-2.155.0-py3-none-any.whl", hash = "sha256:49706bb18d7935da78944ddf91b80dc06cfc3b9d0c561feff801d4a7fc42e77a", size = 1329891, upload-time = "2026-11-30T11:59:41.596Z" },
-]
+sdist = { hash = "sha256:84b5ac0b6b26a08a754ea2f5cb687657c97341fd65c1185e2219fd5c1662ae27" }
 
 [package.optional-dependencies]
 format-opendocument = [
@@ -3214,6 +3211,108 @@ standard = [
     { name = "websockets", version = "16.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11' or python_full_version >= '3.15'" },
     { name = "websockets", version = "17.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11' and python_full_version < '3.15'" },
 ]
+
+[package.metadata]
+requires-dist = [
+    { name = "accelerate", marker = "extra == 'models-local'", specifier = ">=1.0.0,<2" },
+    { name = "accelerate", marker = "extra == 'models-vlm-inline'", specifier = ">=1.2.1,<2.0.0" },
+    { name = "arelle-release", marker = "extra == 'format-xml-xbrl'", specifier = ">=2.38.17,<3.0.0" },
+    { name = "beautifulsoup4", marker = "extra == 'format-html'", specifier = ">=4.12.3,<5.0.0" },
+    { name = "certifi", specifier = ">=2024.7.4" },
+    { name = "defusedxml", marker = "extra == 'format-iwork'", specifier = ">=0.7.1,<0.8.0" },
+    { name = "defusedxml", marker = "extra == 'format-xml-uspto'", specifier = ">=0.7.1,<0.8.0" },
+    { name = "defusedxml", marker = "extra == 'models-local'", specifier = ">=0.7.1,<0.8.0" },
+    { name = "docling-core", specifier = ">=2.109.0,<3.0.0" },
+    { name = "docling-core", extras = ["chunking"], marker = "extra == 'feat-chunking'", specifier = ">=2.109.0,<3.0.0" },
+    { name = "docling-ibm-models", marker = "extra == 'models-local'", specifier = ">=4.0.2,<5" },
+    { name = "docling-parse", marker = "extra == 'format-pdf-docling'", specifier = ">=7.28.0,<8.0.0" },
+    { name = "docling-slim", extras = ["convert-core"], marker = "extra == 'extract-core'" },
+    { name = "docling-slim", extras = ["format-audio"], marker = "extra == 'feat-asr-transformers'" },
+    { name = "docling-slim", extras = ["format-audio"], marker = "extra == 'format-video'" },
+    { name = "docling-slim", extras = ["format-audio", "feat-asr-transformers", "feat-asr-mlx-audio"], marker = "extra == 'models-asr-inline'" },
+    { name = "docling-slim", extras = ["format-docx", "format-pptx", "format-xlsx"], marker = "extra == 'format-office'" },
+    { name = "docling-slim", extras = ["format-html"], marker = "extra == 'format-email'" },
+    { name = "docling-slim", extras = ["format-html"], marker = "extra == 'format-xml-jats'" },
+    { name = "docling-slim", extras = ["format-html"], marker = "extra == 'format-xml-uspto'" },
+    { name = "docling-slim", extras = ["format-html", "format-markdown"], marker = "extra == 'format-web'" },
+    { name = "docling-slim", extras = ["format-pdf", "models-local", "feat-ocr-rapidocr", "format-office", "format-web", "format-latex", "format-email", "format-iwork", "feat-chunking", "extract-core", "service-client", "cli"], marker = "extra == 'standard'" },
+    { name = "docling-slim", extras = ["format-pdf-pypdfium2", "format-pdf-docling"], marker = "extra == 'format-pdf'" },
+    { name = "docling-slim", extras = ["standard", "models-vlm-inline", "models-asr-inline", "format-html-render", "format-xml-jats", "format-xml-uspto", "format-xml-xbrl", "models-remote", "models-onnxruntime", "feat-ocr-easyocr", "feat-ocr-tesserocr", "feat-ocr-mac"], marker = "extra == 'all'" },
+    { name = "easyocr", marker = "extra == 'feat-ocr-easyocr'", specifier = ">=1.7,<2.0" },
+    { name = "einops", marker = "extra == 'models-vlm-inline'", specifier = ">=0.8.1,<1.0.0" },
+    { name = "filetype", specifier = ">=1.2.0,<2.0.0" },
+    { name = "httpx", marker = "extra == 'service-client'", specifier = ">=0.28,<1.0.0" },
+    { name = "huggingface-hub", marker = "extra == 'models-local'", specifier = ">=0.23,<3" },
+    { name = "langcodes", specifier = ">=3.5.0,<4.0.0" },
+    { name = "librosa", marker = "extra == 'format-video'", specifier = ">=0.10.0,<2.0.0" },
+    { name = "lxml", marker = "extra == 'format-xml-jats'", specifier = ">=4.0.0,<7.0.0" },
+    { name = "mail-parser", marker = "extra == 'format-email'", specifier = ">=4.8.0,<5.0.0" },
+    { name = "marko", marker = "extra == 'format-markdown'", specifier = ">=2.1.2,<3.0.0" },
+    { name = "mlx-audio", marker = "python_full_version >= '3.10' and platform_machine == 'arm64' and sys_platform == 'darwin' and extra == 'feat-asr-mlx-audio'", specifier = ">=0.6.4,<0.7.0" },
+    { name = "mlx-vlm", marker = "python_full_version >= '3.10' and platform_machine == 'arm64' and sys_platform == 'darwin' and extra == 'models-vlm-inline'", specifier = ">=0.7.0,<1.0.0" },
+    { name = "mlx-whisper", marker = "python_full_version >= '3.10' and platform_machine == 'arm64' and sys_platform == 'darwin' and extra == 'format-audio'", specifier = ">=0.4.3" },
+    { name = "nemotron-ocr", marker = "python_full_version == '3.12.*' and platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'feat-ocr-nemotron'", specifier = ">=2.0.0" },
+    { name = "numba", marker = "extra == 'format-audio'", specifier = ">=0.63.0" },
+    { name = "numpy", marker = "extra == 'convert-core'", specifier = ">=1.24.0,<3.0.0" },
+    { name = "ocrmac", marker = "sys_platform == 'darwin' and extra == 'feat-ocr-mac'", specifier = ">=1.0.0,<2.0.0" },
+    { name = "odfdo", marker = "extra == 'format-opendocument'", specifier = ">=3.22.0,<4.0.0" },
+    { name = "onnxruntime", marker = "python_full_version >= '3.11' and python_full_version < '3.14' and extra == 'feat-ocr-rapidocr-onnx'", specifier = ">=1.7.0,<2.0.0" },
+    { name = "onnxruntime", marker = "python_full_version < '3.11' and extra == 'feat-ocr-rapidocr-onnx'", specifier = ">=1.7.0,<1.24" },
+    { name = "onnxruntime", marker = "python_full_version >= '3.14' and extra == 'feat-ocr-rapidocr-onnx'", specifier = ">=1.24.1,<2.0.0" },
+    { name = "onnxruntime", marker = "python_full_version >= '3.11' and python_full_version < '3.14' and sys_platform == 'darwin' and extra == 'models-onnxruntime'", specifier = "<2.0.0" },
+    { name = "onnxruntime", marker = "python_full_version < '3.11' and sys_platform == 'darwin' and extra == 'models-onnxruntime'", specifier = "<1.24" },
+    { name = "onnxruntime", marker = "python_full_version >= '3.14' and sys_platform == 'darwin' and extra == 'models-onnxruntime'", specifier = ">=1.24.1,<2.0.0" },
+    { name = "onnxruntime-gpu", marker = "(python_full_version >= '3.11' and python_full_version < '3.14' and sys_platform == 'linux' and extra == 'models-onnxruntime') or (python_full_version >= '3.11' and python_full_version < '3.14' and sys_platform == 'win32' and extra == 'models-onnxruntime')", specifier = "<2.0.0" },
+    { name = "onnxruntime-gpu", marker = "(python_full_version < '3.11' and sys_platform == 'linux' and extra == 'models-onnxruntime') or (python_full_version < '3.11' and sys_platform == 'win32' and extra == 'models-onnxruntime')", specifier = "<1.24" },
+    { name = "onnxruntime-gpu", marker = "(python_full_version >= '3.14' and sys_platform == 'linux' and extra == 'models-onnxruntime') or (python_full_version >= '3.14' and sys_platform == 'win32' and extra == 'models-onnxruntime')", specifier = ">=1.24.1,<2.0.0" },
+    { name = "open-clip-torch", marker = "extra == 'models-vlm-inline'", specifier = ">=3.2.0,<4.0.0" },
+    { name = "openai-whisper", marker = "extra == 'format-audio'", specifier = ">=20250625" },
+    { name = "openpyxl", marker = "extra == 'format-xlsx'", specifier = ">=3.1.5,<4.0.0" },
+    { name = "pandas", marker = "extra == 'feat-ocr-tesserocr'", specifier = ">=2.1.4,<4.0.0" },
+    { name = "peft", marker = "extra == 'models-vlm-inline'", specifier = ">=0.18.1" },
+    { name = "pillow", marker = "extra == 'convert-core'", specifier = ">=10.0.0,<14.0.0" },
+    { name = "playwright", marker = "extra == 'format-html-render'", specifier = ">=1.58.0" },
+    { name = "pluggy", specifier = ">=1.0.0,<2.0.0" },
+    { name = "polyfactory", marker = "extra == 'extract-core'", specifier = ">=2.22.2" },
+    { name = "pydantic", specifier = ">=2.0.0,<3.0.0" },
+    { name = "pydantic-settings", specifier = ">=2.3.0,<3.0.0" },
+    { name = "pylatexenc", marker = "extra == 'format-latex'", specifier = ">=2.10,<3.0" },
+    { name = "pylatexenc", marker = "extra == 'format-pptx'", specifier = ">=2.10,<3.0" },
+    { name = "pypdfium2", marker = "extra == 'format-pdf-pypdfium2'", specifier = ">=4.30.0,!=4.30.1,<6.0.0" },
+    { name = "python-docx", marker = "extra == 'format-docx'", specifier = ">=1.2.0,<2.0.0" },
+    { name = "python-dotenv", marker = "extra == 'cli'", specifier = "~=1.0" },
+    { name = "python-dotenv", marker = "extra == 'service-client'", specifier = "~=1.0" },
+    { name = "python-oxmsg", marker = "extra == 'format-email'", specifier = ">=0.0.2,<0.1.0" },
+    { name = "python-pptx", marker = "extra == 'format-pptx'", specifier = ">=1.0.2,<2.0.0" },
+    { name = "qwen-vl-utils", marker = "extra == 'models-vlm-inline'", specifier = ">=0.0.11" },
+    { name = "rapidocr", marker = "extra == 'feat-ocr-rapidocr'", specifier = ">=3.9.1,<4.0.0" },
+    { name = "rapidocr", marker = "extra == 'feat-ocr-rapidocr-onnx'", specifier = ">=3.9.1,<4.0.0" },
+    { name = "requests", specifier = ">=2.32.2,<3.0.0" },
+    { name = "resemblyzer", marker = "extra == 'format-video'", specifier = ">=0.1.4,<0.2.0" },
+    { name = "rich", marker = "extra == 'cli'", specifier = ">=13.0.0" },
+    { name = "rich", marker = "extra == 'service-client'", specifier = ">=13.0.0" },
+    { name = "rtree", marker = "extra == 'convert-core'", specifier = ">=1.3.0,<2.0.0" },
+    { name = "scikit-image", marker = "extra == 'feat-ocr-easyocr'", specifier = ">=0.19" },
+    { name = "scikit-learn", marker = "extra == 'format-video'", specifier = ">=1.3.0,<2.0.0" },
+    { name = "scipy", marker = "extra == 'convert-core'", specifier = ">=1.9.0,<2.0.0" },
+    { name = "soundfile", marker = "extra == 'format-video'", specifier = ">=0.12.1,<1.0.0" },
+    { name = "tesserocr", marker = "extra == 'feat-ocr-tesserocr'", specifier = ">=2.7.1,<3.0.0" },
+    { name = "timm", marker = "extra == 'models-vlm-inline'", specifier = ">=1.0.22,<2.0.0" },
+    { name = "torch", marker = "extra == 'models-local'", specifier = ">=2.2.2,<3.0.0" },
+    { name = "torchaudio", marker = "extra == 'feat-asr-transformers'", specifier = ">=2.2.2,<3.0.0" },
+    { name = "torchvision", marker = "extra == 'models-local'", specifier = ">=0,<1" },
+    { name = "tqdm", specifier = ">=4.65.0,<5.0.0" },
+    { name = "transformers", marker = "platform_machine == 'arm64' and sys_platform == 'darwin' and extra == 'feat-asr-mlx-audio'", specifier = ">=5.16.0,<6.0.0" },
+    { name = "transformers", marker = "sys_platform == 'darwin' and extra == 'models-vlm-inline'", specifier = ">=4.42.0,!=5.0.*,!=5.1.*,!=5.2.*,!=5.3.*,!=5.9.*,!=5.10.*,!=5.11.*,!=5.12.*,!=5.13.*,!=5.14.*,!=5.15.*,<6.0.0" },
+    { name = "transformers", marker = "sys_platform != 'darwin' and extra == 'models-vlm-inline'", specifier = ">=4.42.0,!=5.0.*,!=5.1.*,!=5.2.*,!=5.3.*,!=5.13.0,<6.0.0" },
+    { name = "transformers", marker = "extra == 'feat-asr-transformers'", specifier = ">=5.16.0,<6.0.0" },
+    { name = "tritonclient", extras = ["grpc"], marker = "extra == 'models-remote'", specifier = ">=2.65.0,<3.0.0" },
+    { name = "typer", marker = "extra == 'cli'", specifier = ">=0.19.0,<0.28.0" },
+    { name = "typer", marker = "extra == 'service-client'", specifier = ">=0.19.0,<0.28.0" },
+    { name = "websockets", marker = "extra == 'service-client'", specifier = ">=14.0,<18.0" },
+    { name = "whisper-s2t-reborn", marker = "(platform_machine != 'arm64' and extra == 'format-audio') or (sys_platform != 'darwin' and extra == 'format-audio')", specifier = ">=1.8.0,<2.0.0" },
+]
+provides-extras = ["convert-core", "extract-core", "format-pdf-pypdfium2", "format-pdf-docling", "format-pdf", "format-docx", "format-pptx", "format-xlsx", "format-office", "format-opendocument", "format-html", "format-markdown", "format-web", "format-latex", "format-email", "format-iwork", "format-xml-jats", "format-xml-uspto", "format-xml-xbrl", "format-html-render", "format-audio", "feat-asr-transformers", "feat-asr-mlx-audio", "format-video", "feat-ocr-rapidocr", "feat-ocr-rapidocr-onnx", "feat-ocr-easyocr", "feat-ocr-tesserocr", "feat-ocr-mac", "feat-ocr-nemotron", "models-local", "models-remote", "models-onnxruntime", "models-vlm-inline", "models-asr-inline", "feat-chunking", "service-client", "cli", "standard", "all"]
 
 [[package]]
 name = "docutils"
