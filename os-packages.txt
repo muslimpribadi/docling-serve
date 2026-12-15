@@ -5,4 +5,5 @@ libglvnd-glx
 glib2
 libatomic
 libgomp
+gcc
 dejavu-sans-fonts
