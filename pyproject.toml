@@ -231,7 +231,7 @@ rocm-sdk-device-gfx1151 = [
   { index = "pytorch-rocm101", group = "rocm101-gfx1151", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'" },
 ]
 
-# docling-slim = { git = "https://github.com/docling-project/docling/", rev = "main" }
+docling-slim = { url = "https://github.com/muslimpribadi/docling/archive/d5c5d423c2950e9657b7818cbca0d2918597583f.tar.gz" }
 # docling-jobkit = { git = "https://github.com/docling-project/docling-jobkit/", branch = "main" }
 # docling-jobkit = { path = "../docling-jobkit", editable = true }
 
