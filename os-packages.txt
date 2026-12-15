@@ -6,4 +6,5 @@ glib2
 libatomic
 libgomp
 gcc
+python3.14-devel
 dejavu-sans-fonts
